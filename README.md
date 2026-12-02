@@ -20,7 +20,7 @@ The bar, numbers, name, and Boss Bar can each be turned on/off in the cheat menu
 
 ## Credits
 
-- blue & Muse — this mod.
+Made by blue with the help of Muse Spark (AI).
 
 ## Source & license
 
