@@ -2,7 +2,7 @@
 
 A CWCheat mod for Monster Hunter Portable 3rd (PSP `ULJM05800` and HD Ver. `NPJB40001`) that shows each monster's health: a bar, the numbers, and the monster's name. Large Monsters also get a fixed boss bar at the top of the screen, plus a stamina display.
 
-Made by blue with the help of Muse Spark (AI). Built from scratch for PPSSPP. Tested on a Helio G85 phone.
+Made by blue with the help of Muse Spark (AI). Built from scratch for PPSSPP.
 
 ## What's new in v1.1.0
 
